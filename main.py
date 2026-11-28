@@ -121,7 +121,7 @@ def parse_weather_data(json_data):
 
 
 def main():
-    """Run the whole application."""
+    """Run the whole application. hello"""
     try:
         api_key = load_api_key()
         city_name = input("Enter a city name: ").strip()
